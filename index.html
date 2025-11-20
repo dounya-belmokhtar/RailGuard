@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>RailGuard</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link rel="icon" href="img/logo1.png" type="image/png">
+
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;700&family=Work+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-dark position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+   <!-- Header Start -->
+<!-- Header Start -->
+<div class="container-fluid p-0">
+    <nav class="navbar navbar-expand-lg navbar-dark px-lg-5">
+        <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+            <h2 class="mb-0 text-primary text-uppercase">
+                <img src="img/switch.png" alt="RailGuard Logo" class="logo me-2">
+                RailGuard
+            </h2>
+        </a>
+
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse"
+            data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav mx-auto p-4 p-lg-0">
+                <a href="index.html" class="nav-item nav-link">Accueil</a>
+                <a href="about.html" class="nav-item nav-link">À propos</a>
+                <a href="service.html" class="nav-item nav-link">Services</a>
+                <a href="team.html" class="nav-item nav-link">Notre Technologie</a>
+
+                <!-- 🔥 رابط جديد لصفحة الديمو -->
+                <a href="demo.html" class="nav-item nav-link">Demo</a>
+            </div>
+
+            <div class="d-none d-lg-flex align-items-center">
+                <a href="contact.html" class="btn btn-outline-primary border-2 px-4 py-2">Contacter Nous</a>
+            </div>
+        </div>
+    </nav>
+</div>
+<!-- Header End -->
+
+
+<!-- Header Start with Video -->
+<div class="container-fluid p-0 position-relative">
+
+    <!-- 🎥 فيديو الباكغراوند -->
+    <video autoplay muted loop class="w-100" style="object-fit: cover; height: 100vh;">
+        <source src="img/trainvd1.mp4" type="video/mp4">
+        Votre navigateur ne supporte pas la vidéo.
+    </video>
+
+    <!-- طبقة شفافة فوق الفيديو -->
+    <div class="video-overlay"></div>
+
+    <!-- نص وسط الفيديو -->
+    <div class="position-absolute top-50 start-50 translate-middle text-center text-white" style="z-index:2;">
+        <h1 class="display-1">RailGuard</h1>
+        <p>Système intelligent de surveillance ferroviaire</p>
+        <a href="#apropos" class="btn btn-outline-primary py-3 px-5">Commencer</a>
+    </div>
+</div>
+<!-- Header End -->
+
+<!-- À propos Start -->
+<div id="apropos" class="container-fluid bg-secondary">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-7 pb-0 pb-lg-5 py-5">
+                <div class="pb-0 pb-lg-5 py-5">
+                    <div class="title wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="title-left">
+                            <h1>À propos de RailGuard</h1>
+                        </div>
+                    </div>
+
+                    <p class="mb-4 wow fadeInUp" data-wow-delay="0.2s">
+                        RailGuard est un système innovant conçu pour améliorer la sécurité ferroviaire 
+                        grâce à une surveillance intelligente et à la détection en temps réel des obstacles 
+                        présents sur les voies. Grâce à la vision par ordinateur et à l’intelligence 
+                        artificielle, notre solution identifie rapidement tout objet dangereux afin de 
+                        prévenir les accidents et d’assurer une meilleure protection des trajets ferroviaires.
+                    </p>
+
+                    <ul class="list-group list-group-flush mb-5 wow fadeInUp" data-wow-delay="0.3s">
+                        <li class="list-group-item bg-dark text-body border-secondary ps-0">
+                            <i class="fa fa-check-circle text-primary me-1"></i> Détection en temps réel des obstacles sur les voies.
+                        </li>
+                        <li class="list-group-item bg-dark text-body border-secondary ps-0">
+                            <i class="fa fa-check-circle text-primary me-1"></i> Analyse d’images basée sur l’IA avec haute précision.
+                        </li>
+                        <li class="list-group-item bg-dark text-body border-secondary ps-0">
+                            <i class="fa fa-check-circle text-primary me-1"></i> Contribution à un environnement ferroviaire plus sûr et intelligent.
+                        </li>
+                    </ul>
+
+                    <div class="row wow fadeInUp" data-wow-delay="0.4s">
+                        <div class="col-6">
+                            <a href="about.html" class="btn btn-outline-primary border-2 py-3 w-100">En savoir plus</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-lg-5 wow fadeInUp" data-wow-delay="0.5s">
+                <img class="img-fluid" src="img/train6.jpg" alt="Présentation de RailGuard">
+            </div>
+        </div>
+    </div>
+</div>
+<!-- À propos End -->
+
+
+
+<!-- Services Section Start -->
+<div class="container-fluid py-5" id="services">
+    <div class="container py-5">
+        <div class="text-center">
+            <div class="title wow fadeInUp" data-wow-delay="0.1s">
+                <div class="title-center">
+                    <h5>Nos Services</h5>
+                    <h1>Comment RailGuard vous aide</h1>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-5">
+
+            <div class="col-md-3 text-center">
+                <img class="img-fluid rounded-circle mb-3" src="img/1.png" alt="Détection intelligente">
+                <h5>Détection intelligente</h5>
+                <p>Identifier automatiquement les déchets et obstacles sur les voies ferrées.</p>
+                <a href="service.html#detection" class="btn btn-outline-primary mt-2">En savoir plus</a>
+            </div>
+
+            <div class="col-md-3 text-center">
+                <img class="img-fluid rounded-circle mb-3" src="img/ai.jpg" alt="Analyse IA">
+                <h5>Analyse assistée par IA</h5>
+                <p>Analyse en temps réel des images pour détecter tout élément anormal.</p>
+                <a href="service.html#analyse" class="btn btn-outline-primary mt-2">En savoir plus</a>
+            </div>
+
+            <div class="col-md-3 text-center">
+                <img class="img-fluid rounded-circle mb-3" src="img/3.jpg" alt="Stockage et suivi">
+                <h5>Stockage et suivi</h5>
+                <p>Les alertes et données sont stockées et suivies pour une sécurité optimale.</p>
+                <a href="service.html#suivi" class="btn btn-outline-primary mt-2">En savoir plus</a>
+            </div>
+
+            <div class="col-md-3 text-center">
+                <img class="img-fluid rounded-circle mb-3" src="img/4.jpg" alt="Tableau de bord">
+                <h5>Tableau de bord central</h5>
+                <p>Visualisation en temps réel des alertes et décisions rapides pour la sécurité.</p>
+                <a href="service.html#dashboard" class="btn btn-outline-primary mt-2">En savoir plus</a>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Services Section End -->
+
+
+
+
+   
+
+<!-- Technologie Start -->
+<div class="container-fluid py-5">
+    <div class="container py-5">
+        <div class="text-center">
+            <div class="title wow fadeInUp" data-wow-delay="0.1s">
+                <div class="title-center">
+                    <h5>Notre Technologie</h5>
+                    <h1>Ce qui rend RailGuard intelligent</h1>
+                </div>
+            </div>
+        </div>
+
+        <!-- Élément 1 -->
+        <div class="service-item service-item-left">
+            <div class="row g-0 align-items-center">
+                <div class="col-md-5">
+                    <div class="service-img p-5 wow fadeInRight" data-wow-delay="0.2s">
+                        <img class="img-fluid rounded-circle" src="img/ai1.jpg" alt="Intelligence Artificielle">
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <div class="service-text px-5 px-md-0 py-md-5 wow fadeInRight" data-wow-delay="0.5s">
+                        <h3 class="text-uppercase">Détection intelligente (IA)</h3>
+                        <p class="mb-4">
+                            Notre système utilise un modèle d’intelligence artificielle capable d’analyser en temps réel les images 
+                            de la voie ferrée pour détecter tout obstacle présent et alerter immédiatement les opérateurs.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Élément 2 -->
+        <div class="service-item service-item-right">
+            <div class="row g-0 align-items-center">
+                <div class="col-md-5 order-md-1 text-md-end">
+                    <div class="service-img p-5 wow fadeInLeft" data-wow-delay="0.2s">
+                        <img class="img-fluid rounded-circle" src="img/cam1.jpeg" alt="Caméra et vision nocturne">
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <div class="service-text px-5 px-md-0 py-md-5 text-md-end wow fadeInLeft" data-wow-delay="0.5s">
+                        <h3 class="text-uppercase">Caméra et vision nocturne</h3>
+                        <p class="mb-4">
+                            RailGuard est équipé d’une caméra haute résolution avec vision nocturne, assurant une surveillance 
+                            continue des voies, même dans des conditions de faible luminosité.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Élément 3 -->
+        <div class="service-item service-item-left">
+            <div class="row g-0 align-items-center">
+                <div class="col-md-5">
+                    <div class="service-img p-5 wow fadeInRight" data-wow-delay="0.2s">
+                        <img class="img-fluid rounded-circle" src="img/images.jpeg" alt="Traitement embarqué Raspberry Pi">
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <div class="service-text px-5 px-md-0 py-md-5 wow fadeInRight" data-wow-delay="0.5s">
+                        <h3 class="text-uppercase">Traitement embarqué</h3>
+                        <p class="mb-4">
+                           
+                            Le système utilise une unité embarquée pour le traitement des images et l’analyse en temps réel. 
+                            Cette unité permet de détecter rapidement les obstacles sur la voie et de générer des alertes immédiates,
+                            assurant ainsi une sécurité optimale.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- Technologie End -->
+  
+<!-- Video Explicatif après Nos Technologie -->
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h2 class="text-primary text-uppercase"> Vidéo Explicative Complète</h2>
+        <p class="lead">Découvrez le projet RailGuard en détail : idée, installation, IA et résultats.</p>
+    </div>
+    <div class="text-center">
+        <video controls width="80%" style="border-radius: 10px; border: 2px solid #b6b4b4;" poster="img/video-poster.jpg">
+            <source src="video/tutorial.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la lecture de la vidéo.
+        </video>
+    </div>
+</div>
+
+
+
+
+<div class="container text-center my-5">
+    <a href="demo.html" 
+       class="btn py-3 px-5 demo-btn">
+        Tester la Démo
+    </a>
+</div>
+
+<style>
+.demo-btn {
+    border: 2px solid #69571f;
+    color: #71622d;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.3s ease-in-out;
+}
+
+/* Hover doré جميل */
+.demo-btn:hover {
+    background: linear-gradient(45deg, #927335, #b49a62, #b68d3d);
+    color: #000;
+    border-color: #e7c680;
+    transform: scale(1.05);
+}
+</style>
+
+
+
+
+    
+
+    <!-- Footer Start -->
+<div class="container-fluid bg-dark text-light footer py-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container text-center py-5">
+        <a href="index.html">
+            <h1 class="display-4 mb-3 text-white text-uppercase"><i class="fa-solid fa-train"></i> RailGuard</h1>
+        </a>
+        <div class="d-flex justify-content-center mb-4">
+            <a class="btn btn-lg-square btn-outline-primary border-2 m-1" href="#!"><i class="fab fa-twitter"></i></a>
+            <a class="btn btn-lg-square btn-outline-primary border-2 m-1" href="#!"><i class="fab fa-facebook-f"></i></a>
+            <a class="btn btn-lg-square btn-outline-primary border-2 m-1" href="#!"><i class="fab fa-youtube"></i></a>
+            <a class="btn btn-lg-square btn-outline-primary border-2 m-1" href="#!"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p>&copy; <a class="border-bottom" href="#">RailGuard</a>, Tous droits réservés.</p>
+
+        <!--/*** The author’s attribution link must remain intact in the template. ***/-->
+        <!--/*** If you wish to remove this credit link, please purchase the Pro Version . ***/-->
+        <p class="mb-0">Conçu par <a class="border-bottom" href="https://htmlcodex.com">HTML Codex</a>. Distribué par <a href="https://themewagon.com" target="_blank">ThemeWagon</a>.</p>
+    </div>
+</div>
+<!-- Footer End -->
+
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-outline-primary border-2 btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

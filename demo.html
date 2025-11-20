@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <title>RailGuard </title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <!-- Favicon -->
+   <link rel="icon" href="img/logo1.png" type="image/png">
+
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;700&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+         class="show bg-dark position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status"></div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Header Start -->
+    <div class="container-fluid p-0">
+        <nav class="navbar navbar-expand-lg navbar-dark px-lg-5">
+            <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+                <h2 class="mb-0 text-primary text-uppercase">
+                    <img src="img/switch.png" alt="RailGuard Logo" class="logo me-2">
+                    RailGuard
+                </h2>
+            </a>
+
+            <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav mx-auto p-4 p-lg-0">
+                    <a href="index.html" class="nav-item nav-link">Accueil</a>
+                    <a href="about.html" class="nav-item nav-link">À propos</a>
+                    <a href="service.html" class="nav-item nav-link">Services</a>
+                    <a href="team.html" class="nav-item nav-link">Notre Technologie</a>
+                    <a href="demo.html" class="nav-item nav-link active">Demo</a>
+                </div>
+
+                <div class="d-none d-lg-flex align-items-center">
+                    <a href="contact.html" class="btn btn-outline-primary border-2 px-4 py-2">Contacter Nous</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <!-- Header End -->
+
+    <!-- Page Header (optionnel) -->
+    <div class="page-header pb-5">
+        <div class="container text-center py-5">
+            <h1 class="display-4 text-uppercase mb-3 animated slideInDown">Démonstration</h1>
+            <nav aria-label="breadcrumb" class="animated slideInDown">
+                <ol class="breadcrumb justify-content-center text-uppercase mb-0">
+                    <li class="breadcrumb-item"><a class="text-white" href="index.html">Accueil</a></li>
+                    <li class="breadcrumb-item text-primary active" aria-current="page">Démo</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Demo Section Start -->
+    <div class="container py-5">
+
+        <!-- Title -->
+        <div class="text-center mb-5">
+            <h1 class="text-primary text-uppercase">Démo RailGuard</h1>
+            <p class="lead">
+                Découvrez comment notre système d’intelligence artificielle détecte les anomalies
+                sur les voies ferrées avec un taux de précision élevé et une analyse en temps réel.
+            </p>
+        </div>
+
+        <!-- Video Demo -->
+        <div class="mb-5 text-center">
+            <h3 class="mb-3">🎥 Vidéo Démonstrative du Système</h3>
+            <video controls width="80%" style="border-radius: 10px; border: 2px solid #444;">
+                <source src="video/demo.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture de la vidéo.
+            </video>
+            <p class="mt-3">Cette vidéo montre la détection des obstacles et l'analyse du rail en temps réel.</p>
+        </div>
+
+        <!-- AI Detection Simulation -->
+        <div class="bg-dark text-light p-4 rounded shadow mb-5">
+            <h3 class="mb-3">🧠 Simulation de Détection IA</h3>
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="img/detection.jpg" class="img-fluid rounded" alt="Détection IA">
+                </div>
+                <div class="col-md-6 d-flex flex-column justify-content-center">
+                    <p><strong>Statut Actuel :</strong> Aucun obstacle détecté</p>
+                    <p><strong>Taux de Confiance :</strong> 94%</p>
+                    <p><strong>Modèle :</strong> YOLOv8 – Analyse en temps réel</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Try Button -->
+        <div class="text-center mb-5">
+            <a href="#" class="btn btn-primary px-5 py-3">🔍 Essayer la Démo</a>
+        </div>
+
+        <!-- Full Tutorial -->
+        <div class="mb-5 text-center">
+            <h3 class="mb-3">📘 Vidéo Explicative Complète</h3>
+            <video controls width="80%" style="border-radius: 10px; border: 2px solid #444;">
+                <source src="video/tutorial.mp4" type="video/mp4">
+            </video>
+            <p class="mt-3">Cette vidéo explique le projet complet : idée, installation, IA et résultats.</p>
+        </div>
+
+    </div>
+    <!-- Demo Section End -->
+
+    <!-- Footer Start (single) -->
+    <div class="container-fluid bg-dark text-light py-4 text-center">
+        <p class="mb-0">&copy; 2025 RailGuard. Tous droits réservés.</p>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Back to Top (single) -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries (single, ordered) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+    <script>
+        // Spinner: hide after full load
+        $(window).on('load', function () {
+            $('#spinner').fadeOut('slow', function () { $(this).remove(); });
+        });
+    </script>
+
+</body>
+</html>
