@@ -545,3 +545,14 @@ a:hover {
 .carousel-control-next {
     display: none !important;
 }
+
+
+
+/* Supprimer le contour rose au clic/focus */
+.btn-outline-primary:focus,
+.btn-outline-primary:active,
+.btn-outline-primary:visited,
+.btn-outline-primary:focus-visible {
+    box-shadow: none !important;
+    outline: none !important;
+}
